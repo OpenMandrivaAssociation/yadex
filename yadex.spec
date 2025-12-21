@@ -8,6 +8,11 @@ Source:		http://www.teaser.fr/~amajorel/yadex/%name-%version.tar.bz2
 Patch0:		yadex-fix-compil.patch
 Patch1:		yadex-1.7.0-gcc45.patch
 URL:		https://www.teaser.fr/~amajorel/yadex
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(x11)
 
 %description

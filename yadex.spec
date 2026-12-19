@@ -1,7 +1,7 @@
 Summary:	Level editor for DOOM
 Name:		yadex
 Version:	1.7.0
-Release:	13
+Release:	14
 License:	GPL
 Group:		Games/Arcade
 Source:		http://www.teaser.fr/~amajorel/yadex/%name-%version.tar.bz2
@@ -23,8 +23,8 @@ Strife and Doom alpha. It is available under the terms of the GPL.
 
 %prep
 %setup -q
-%patch0 -p0 -b .fix-compil
-%patch1 -p0 -b .gcc
+%patch 0 -p0 -b .fix-compil
+%patch 1 -p0 -b .gcc
 
 %build
 ./configure --prefix=%_prefix
